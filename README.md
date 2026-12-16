@@ -20,8 +20,18 @@ My focus is connecting data engineering, machine learning and software developme
 | [SQL Data Warehouse](https://github.com/sadman18/SQL-data-warehouse-project) | Data engineering and SQL |
 | [Music Matcher](https://github.com/sadman18/Music-Matcher) | Application development |
 | [Power BI](https://github.com/sadman18/PowerBI) | Business intelligence and visualization |
-| [Artificial Intelligence](https://github.com/sadman18/Artificial-Intelligence) | AI coursework and exploration |
+| [Bulldozer Price Regression](https://github.com/sadman18/Bulldozer) | Machine learning regression |
 | [Full Stack](https://github.com/sadman18/Full-Stack) | Web development |
+
+## Repository directory
+
+| Category | Repositories |
+| --- | --- |
+| AI & machine learning | [Heart Disease Classification](https://github.com/sadman18/Heart-Disease-Classification), [Bulldozer](https://github.com/sadman18/Bulldozer), [Music Matcher](https://github.com/sadman18/Music-Matcher) |
+| Data & analytics | [SQL Data Warehouse](https://github.com/sadman18/SQL-data-warehouse-project), [Power BI](https://github.com/sadman18/PowerBI) |
+| Web development coursework | [Full Stack](https://github.com/sadman18/Full-Stack), [Website Designing](https://github.com/sadman18/Website-Designing), [Vue Frontend](https://github.com/sadman18/Programming-Web), [ASP.NET Backend](https://github.com/sadman18/Programming_Web_Backend) |
+| Programming practice | [C# Fundamentals](https://github.com/sadman18/Programming-Fundamentals), [What To Cook](https://github.com/sadman18/What-To-Cook) |
+| Desktop coursework | [Bank](https://github.com/sadman18/Bank), [Bank Project](https://github.com/sadman18/Bank-Project) |
 
 ## Technology interests
 
