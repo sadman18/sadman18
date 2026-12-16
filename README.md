@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" alt="Syed Sadman Mohammed — Data Science, AI and Software Engineering" width="100%">
 
-[LinkedIn](https://www.linkedin.com/in/sadman-mohammed/) · [Repositories](https://github.com/sadman18?tab=repositories)
+[**Live portfolio**](https://sadman18.github.io/sadman18/) · [LinkedIn](https://www.linkedin.com/in/sadman-mohammed/) · [Repositories](https://github.com/sadman18?tab=repositories)
 
 </div>
 
@@ -17,6 +17,8 @@ My focus is connecting data engineering, machine learning and software developme
 <img src="./assets/engineering-dashboard.svg" alt="AI, data engineering, software development and security focus areas" width="100%">
 
 ## Selected projects
+
+Explore the [interactive portfolio and project case studies](https://sadman18.github.io/sadman18/#projects). These are learning and portfolio artifacts; measured results and production readiness require separate verification.
 
 | Project | Focus |
 | --- | --- |
