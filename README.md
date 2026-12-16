@@ -12,6 +12,10 @@ Data Science, Protection & Security graduate with an interest in building secure
 
 My focus is connecting data engineering, machine learning and software development with practical business problems, while keeping privacy and security in mind.
 
+## Engineering focus
+
+<img src="./assets/engineering-dashboard.svg" alt="AI, data engineering, software development and security focus areas" width="100%">
+
 ## Selected projects
 
 | Project | Focus |
